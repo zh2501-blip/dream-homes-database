@@ -1,0 +1,171 @@
+CREATE VIEW
+   state_name   | march_sold | april_sold | pct_change_sold | points_above_national | march_median_price | april_median_price 
+----------------+------------+------------+-----------------+-----------------------+--------------------+--------------------
+ Tennessee      |        697 |       1359 |            95.0 |                  83.6 |             229000 |             250000
+ Illinois       |       6044 |      11523 |            90.7 |                  79.3 |             255000 |             290000
+ Minnesota      |       3373 |       5601 |            66.1 |                  54.7 |             299900 |             310000
+ Idaho          |        691 |       1145 |            65.7 |                  54.3 |             448888 |             455000
+ Michigan       |       1019 |       1606 |            57.6 |                  46.2 |             175000 |             179000
+ Wisconsin      |       2809 |       4376 |            55.8 |                  44.4 |             227900 |             239900
+ Colorado       |        762 |       1162 |            52.5 |                  41.1 |             458250 |             480000
+ Arkansas       |        670 |        955 |            42.5 |                  31.2 |             241600 |             258815
+ Oregon         |       2603 |       3457 |            32.8 |                  21.4 |             523250 |             520000
+ North Carolina |       4928 |       6342 |            28.7 |                  17.3 |             269900 |             280000
+(10 rows)
+
+ region_name | rank_in_region |    county_name     |  state_name   | homes_sold | median_price | median_price_per_sqft 
+-------------+----------------+--------------------+---------------+------------+--------------+-----------------------
+ Midwest     |              1 | Cook County        | Illinois      |      11978 |       300000 |                   200
+ Midwest     |              2 | Cuyahoga County    | Ohio          |       5530 |       150000 |                    92
+ Midwest     |              3 | St. Louis County   | Missouri      |       5527 |       200000 |                   139
+ Northeast   |              1 | Middlesex County   | Massachusetts |       5927 |       649900 |                   355
+ Northeast   |              2 | Worcester County   | Massachusetts |       3743 |       355000 |                   215
+ Northeast   |              3 | Erie County        | New York      |       3476 |       189900 |                   131
+ South       |              1 | Harris County      | Texas         |      20206 |       300000 |                   154
+ South       |              2 | Dallas County      | Texas         |       9049 |       330000 |                   195
+ South       |              3 | Tarrant County     | Texas         |       8333 |       325000 |                   174
+ West        |              1 | Los Angeles County | California    |      24645 |       825000 |                   559
+ West        |              2 | Maricopa County    | Arizona       |      16890 |       449000 |                   270
+ West        |              3 | San Diego County   | California    |      13609 |       740000 |                   518
+(12 rows)
+
+    county_name     |   state_name   | for_sale | sold | months_of_supply |   market_type   
+--------------------+----------------+----------+------+------------------+-----------------
+ Monroe County      | New York       |      646 | 3038 |              1.4 | seller's market
+ Middlesex County   | Massachusetts  |     1422 | 5931 |              1.6 | seller's market
+ Hampden County     | Massachusetts  |      582 | 2264 |              1.7 | seller's market
+ Norfolk County     | Massachusetts  |      744 | 2784 |              1.8 | seller's market
+ Essex County       | Massachusetts  |      694 | 2383 |              1.9 | seller's market
+ Worcester County   | Massachusetts  |     1108 | 3746 |              2.0 | seller's market
+ Plymouth County    | Massachusetts  |      684 | 2161 |              2.1 | seller's market
+ Mecklenburg County | North Carolina |     2195 | 5924 |              2.4 | seller's market
+ Tulsa County       | Oklahoma       |     1513 | 3896 |              2.6 | seller's market
+ Bristol County     | Massachusetts  |      701 | 1776 |              2.6 | seller's market
+(10 rows)
+
+      state_name      | asking_price_per_sqft | sold_price_per_sqft | asking_premium_pct | sold_listings 
+----------------------+-----------------------+---------------------+--------------------+---------------
+ New York             |                   306 |                 147 |              107.5 |         25314
+ Kansas               |                   135 |                  87 |               54.9 |          3716
+ Colorado             |                   276 |                 216 |               27.8 |          4465
+ Ohio                 |                   126 |                 101 |               25.1 |         19527
+ Massachusetts        |                   358 |                 294 |               21.8 |         27143
+ Montana              |                   284 |                 234 |               21.7 |          2051
+ Louisiana            |                   141 |                 116 |               20.9 |          2417
+ Michigan             |                   146 |                 123 |               18.9 |          5102
+ Delaware             |                   198 |                 169 |               17.5 |          3053
+ Tennessee            |                   192 |                 164 |               17.1 |          3445
+ Florida              |                   240 |                 205 |               17.0 |         70293
+ South Carolina       |                   181 |                 155 |               16.8 |          5387
+ Wisconsin            |                   162 |                 141 |               15.3 |          8595
+ Pennsylvania         |                   167 |                 147 |               14.2 |         26134
+ Idaho                |                   280 |                 253 |               10.4 |          4208
+ Alabama              |                   146 |                 133 |               10.0 |          6133
+ Rhode Island         |                   262 |                 239 |                9.6 |          4617
+ New Jersey           |                   223 |                 205 |                9.1 |          8246
+ Missouri             |                   147 |                 135 |                8.6 |         13773
+ Texas                |                   177 |                 163 |                8.3 |         72518
+ Arizona              |                   254 |                 238 |                6.6 |         30965
+ Oklahoma             |                   135 |                 127 |                6.5 |         16496
+ Kentucky             |                   140 |                 133 |                5.3 |          5530
+ Illinois             |                   166 |                 158 |                5.3 |         27074
+ North Carolina       |                   185 |                 176 |                5.0 |         18521
+ New Mexico           |                   175 |                 168 |                4.4 |          6641
+ Minnesota            |                   168 |                 161 |                4.3 |         17533
+ Georgia              |                   164 |                 158 |                3.3 |         24047
+ Maryland             |                   206 |                 202 |                2.0 |         23935
+ District of Columbia |                   543 |                 535 |                1.5 |          3643
+ Iowa                 |                   150 |                 149 |                0.8 |          8624
+ Washington           |                   313 |                 312 |                0.3 |         34048
+ Virginia             |                   202 |                 209 |               -3.5 |         30918
+ Oregon               |                   288 |                 300 |               -3.9 |         11033
+ West Virginia        |                   112 |                 120 |               -6.6 |          3159
+ California           |                   424 |                 461 |               -8.0 |        119584
+ Nevada               |                   271 |                 298 |               -9.1 |          3597
+ Arkansas             |                   132 |                 157 |              -15.4 |          3037
+(38 rows)
+
+    county_name    |  state_name  | listings | new_construction | pct_new_construction | median_new_price 
+-------------------+--------------+----------+------------------+----------------------+------------------
+ Lee County        | Alabama      |      774 |              193 |                 24.9 |           436799
+ Boone County      | Kentucky     |     1289 |              259 |                 20.1 |           480600
+ Williamson County | Texas        |     1588 |              302 |                 19.0 |           442992
+ Fairfield County  | Ohio         |      582 |              107 |                 18.4 |           416990
+ Ottawa County     | Michigan     |     1032 |              188 |                 18.2 |           441500
+ Delaware County   | Ohio         |      838 |              148 |                 17.7 |           439150
+ Clermont County   | Ohio         |      740 |              115 |                 15.5 |           470995
+ Lebanon County    | Pennsylvania |      793 |              120 |                 15.1 |           514325
+ Hays County       | Texas        |     1350 |              204 |                 15.1 |           456945
+ Warren County     | Ohio         |      934 |              139 |                 14.9 |           469900
+(10 rows)
+
+      county_name      |   state_name   | listings | brokerages | top_brokerage_share_pct | hhi  | market_type  
+-----------------------+----------------+----------+------------+-------------------------+------+--------------
+ Cherokee County       | Oklahoma       |      702 |         48 |                    71.7 | 5230 | concentrated
+ Saline County         | Kansas         |      515 |         26 |                    50.1 | 2900 | concentrated
+ Sangamon County       | Illinois       |      730 |         31 |                    46.6 | 2883 | concentrated
+ Garrett County        | Maryland       |      648 |         51 |                    44.4 | 2672 | concentrated
+ Centre County         | Pennsylvania   |      838 |         52 |                    40.1 | 2453 | moderate
+ Jasper County         | Missouri       |      570 |         53 |                    45.1 | 2349 | moderate
+ Clay County           | North Carolina |     1040 |         63 |                    45.9 | 2284 | moderate
+ Laramie County        | Wyoming        |      624 |         33 |                    41.7 | 2262 | moderate
+ Jefferson County      | Ohio           |      509 |         39 |                    39.9 | 2127 | moderate
+ Cape Girardeau County | Missouri       |      798 |         37 |                    38.2 | 2003 | moderate
+(10 rows)
+
+ brokerage_id |  home_state   | listings | sold | pct_sold | national_rank 
+--------------+---------------+----------+------+----------+---------------
+         2802 | California    |      936 |  804 |     85.9 |             1
+        53224 | New York      |      511 |  423 |     82.8 |             2
+        56419 | Massachusetts |      528 |  429 |     81.3 |             3
+        11573 | California    |      703 |  558 |     79.4 |             4
+        55052 | Minnesota     |      533 |  410 |     76.9 |             5
+        57368 | Ohio          |      565 |  422 |     74.7 |             6
+       104454 | Arizona       |      615 |  455 |     74.0 |             7
+        90671 | California    |      843 |  617 |     73.2 |             8
+        54823 | Oregon        |      626 |  444 |     70.9 |             9
+        10400 | California    |      650 |  460 |     70.8 |            10
+(10 rows)
+
+   state_name   | resales | median_years_held | years_vs_national | pct_resold_within_2_years | rank 
+----------------+---------+-------------------+-------------------+---------------------------+------
+ Georgia        |    2396 |               3.4 |              -3.8 |                      39.0 |    1
+ North Carolina |    2092 |               5.5 |              -1.6 |                      21.1 |    2
+ Arizona        |    5691 |               6.0 |              -1.2 |                      24.5 |    3
+ Wisconsin      |    1457 |               6.0 |              -1.2 |                      14.3 |    4
+ Minnesota      |    2903 |               6.1 |              -1.1 |                      17.1 |    5
+ Oklahoma       |    1457 |               6.5 |              -0.6 |                      19.2 |    6
+ Oregon         |    2011 |               6.5 |              -0.6 |                      14.1 |    7
+ Texas          |    7720 |               6.8 |              -0.4 |                      12.8 |    8
+ Florida        |   12271 |               6.8 |              -0.3 |                      20.9 |    9
+ Missouri       |    1047 |               6.9 |              -0.2 |                      18.6 |   10
+(10 rows)
+
+   county_name    |  state_name  | listings | brokerages | listings_per_brokerage | times_median 
+------------------+--------------+----------+------------+------------------------+--------------
+ San Juan County  | New Mexico   |     1371 |         34 |                   40.3 |          4.6
+ Polk County      | Iowa         |     5417 |        159 |                   34.1 |          3.9
+ Allegheny County | Pennsylvania |     7632 |        231 |                   33.0 |          3.7
+ King County      | Washington   |    15268 |        507 |                   30.1 |          3.4
+ Calcasieu Parish | Louisiana    |     2280 |         76 |                   30.0 |          3.4
+ Spokane County   | Washington   |     5186 |        174 |                   29.8 |          3.4
+ Johnson County   | Iowa         |     1961 |         70 |                   28.0 |          3.2
+ Cuyahoga County  | Ohio         |     9956 |        357 |                   27.9 |          3.2
+ Erie County      | Pennsylvania |     1578 |         58 |                   27.2 |          3.1
+ Mohave County    | Arizona      |     6108 |        225 |                   27.1 |          3.1
+(10 rows)
+
+ brokerage_id |   home_state   | listings | flagged | pct_flagged | times_overall_rate |       top_reason        | rank_in_state 
+--------------+----------------+----------+---------+-------------+--------------------+-------------------------+---------------
+        85765 | Ohio           |      322 |     226 |       70.19 |              413.3 | missing price           |             1
+        77505 | Montana        |      589 |     110 |       18.68 |              110.0 | price of $1,000 or less |             1
+        61696 | California     |      342 |      47 |       13.74 |               80.9 | more than 20 bedrooms   |             1
+        74048 | Iowa           |      344 |      42 |       12.21 |               71.9 | price of $1,000 or less |             1
+        63715 | Texas          |     3290 |     312 |        9.48 |               55.8 | missing price           |             1
+        25403 | Tennessee      |      308 |      21 |        6.82 |               40.2 | missing price           |             1
+        46047 | Idaho          |      731 |      36 |        4.92 |               29.0 | price of $1,000 or less |             1
+        73294 | Tennessee      |      354 |      11 |        3.11 |               18.3 | missing price           |             2
+        53329 | North Carolina |      336 |       7 |        2.08 |               12.3 | missing price           |             1
+       103296 | Tennessee      |      592 |       9 |        1.52 |                9.0 | price of $1,000 or less |             3
+(10 rows)
+
